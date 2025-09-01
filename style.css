@@ -1,0 +1,49 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+}
+
+#page1{
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  padding: 0 1vw;
+  padding-top: 19vh;
+}
+#page1 h1{
+  font-size: 14vw;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-transform: uppercase;
+  line-height: 14vw;
+  letter-spacing: -5px;
+}
+
+#video-container{
+  height: 100vh;
+  width: 100%;
+  background-color: gray;
+  margin-top: 1vw;
+  position: relative;
+}
+
+#video-container video{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+#video-container #play{ 
+  padding: 4vw;
+  background-color: black;
+  color: white;
+  font-size: 3vw;
+  text-transform: uppercase;
+  font-family: futura;
+}
